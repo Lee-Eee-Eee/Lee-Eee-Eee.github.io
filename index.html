@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>李涛 Tao Li — 探测器、嵌入式与科研工具</title>
+  <meta name="description" content="李涛（Tao Li），清华大学工程物理系本科生。伽马射线探测器标定、裸机嵌入式系统与可复现科研工具。" />
+  <link rel="icon" type="image/png" href="./assets/dada-stamp.png" />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-edition="ink">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header wrap" id="top">
+    <a class="brand link" href="#top">Lee-Eee-Eee</a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a class="link" href="#work">项目</a>
+      <a class="link" href="#about">关于</a>
+      <a class="link" href="#contact">联系</a>
+      <div class="edition-switch" role="group" aria-label="色版切换">
+        <button type="button" class="edition-btn is-active" data-set-edition="ink" aria-pressed="true">墨黑</button>
+        <button type="button" class="edition-btn" data-set-edition="cobalt" aria-pressed="false">群青</button>
+        <button type="button" class="edition-btn" data-set-edition="vermilion" aria-pressed="false">朱红</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero: Ring of frames around the headline -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-ring" id="hero-ring"></div>
+      <div class="hero-core">
+        <h1 class="display lines" id="hero-title">
+          <span class="line"><span data-line style="--i:0">李涛 Tao Li</span></span>
+          <span class="line"><span data-line style="--i:1">探测器与嵌入式</span></span>
+        </h1>
+        <p class="hero-support" id="hero-support" data-rise style="--i:2">
+          清华大学工程物理系本科生，写伽马射线探测器标定、裸机单片机与科研工具。
+        </p>
+        <div class="hero-actions" data-rise style="--i:3">
+          <a class="button" href="#work">浏览项目</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. intro: Title, note, facts row (Cadmium Yellow) -->
+    <section class="section intro wrap" id="intro" aria-labelledby="intro-heading">
+      <div class="grid intro-top">
+        <h2 class="head intro-title" id="intro-heading" data-reveal>从测量数据到工作系统</h2>
+        <p class="intro-note" data-reveal style="--i:1">
+          把物理测量、硬件电路和可复现脚本接在一起。平时做天格探测器地面标定与在轨响应，也给命令行工具做过需要深蹲才能放行权限的单片机桌宠。
+        </p>
+      </div>
+
+      <div class="facts-row nums" data-reveal style="--i:2">
+        <div class="fact">
+          <p class="fact-val">GRID 10B/11B</p>
+          <p class="fact-desc">天格伽马载荷温偏标定与在轨响应</p>
+        </div>
+        <div class="fact">
+          <p class="fact-val">KL25Z128</p>
+          <p class="fact-desc">无操作系统裸机 C 固件与串口桥接</p>
+        </div>
+        <div class="fact">
+          <p class="fact-val">24 Notebooks</p>
+          <p class="fact-desc">从手算梯度到扩散模型的中文 ML 课程</p>
+        </div>
+        <div class="fact">
+          <p class="fact-val">北京 · 清华</p>
+          <p class="fact-desc">工程物理系本科在读</p>
+        </div>
+      </div>
+
+      <div class="grid intro-media">
+        <figure class="intro-fig shutter" data-reveal>
+          <img src="./assets/grid-ec-peaks.png" width="1280" height="960" alt="GRID Calibration Lab 中的 Co-60 双峰能谱拟合与残差界面" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. work: Loose scatter with pauses (Crisp Stone) -->
+    <section class="section work wrap" id="work" aria-labelledby="work-heading">
+      <h2 class="head work-title" id="work-heading" data-reveal>项目</h2>
+
+      <div class="work-stack">
+        <!-- Item 1: cols 1-6, 3:2 -->
+        <article class="work-item work-left" data-reveal>
+          <p class="work-meta"><a class="link" href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab" target="_blank" rel="noopener noreferrer">GRID Calibration Lab</a></p>
+          <a class="work-frame ratio-3-2 shutter" data-reveal href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/grid-surface.jpg" width="1200" height="800" loading="lazy" alt="GRID Calibration Lab 三维温偏增益曲面" />
+          </a>
+          <p class="work-desc">天格伽马暴探测器地面标定工作台，把三维曲面、质量图、原始能谱和拟合残差放在一起，支持当场局部重算与配置比对。</p>
+        </article>
+
+        <!-- Item 2: cols 9-12, 4:5 (real muted looping MP4 footage) -->
+        <article class="work-item work-right" data-reveal>
+          <p class="work-meta"><a class="link" href="https://github.com/Lee-Eee-Eee/claudee-deskpet" target="_blank" rel="noopener noreferrer">Claudee 桌面硬件宠</a></p>
+          <a class="work-frame ratio-4-5 shutter" data-reveal href="https://github.com/Lee-Eee-Eee/claudee-deskpet" target="_blank" rel="noopener noreferrer">
+            <video autoplay muted loop playsinline poster="./assets/claudee-idle.png" width="640" height="800" aria-label="Claudee 硬件桌宠深蹲权限挑战实机演示">
+              <source src="./assets/claudee-squat.mp4" type="video/mp4" />
+            </video>
+          </a>
+          <p class="work-desc">用 KL25Z128 教学板和裸机 C 写的 Claude Code 桌宠：屏幕实时显示花费与 token，想放行危险命令得先举着板子做 10 个深蹲。</p>
+        </article>
+
+        <!-- Standalone remark in cols 2-5 beside item 2/3 -->
+        <p class="work-remark" data-reveal>
+          算力可以很快给出十组结果，但假设怎么来、实验能不能复算，得由人拍板。
+        </p>
+
+        <!-- Item 3: cols 3-9, 16:9 -->
+        <article class="work-item work-center" data-reveal>
+          <p class="work-meta"><a class="link" href="https://github.com/Lee-Eee-Eee/ohmyplt" target="_blank" rel="noopener noreferrer">ohmyplt</a></p>
+          <a class="work-frame ratio-16-9 shutter" data-reveal href="https://github.com/Lee-Eee-Eee/ohmyplt" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/ohmyplt-network.png" width="1280" height="720" loading="lazy" alt="ohmyplt 科研网络结构示意图" />
+          </a>
+          <p class="work-desc">科研绘图技能，处理数据图、实验装置与网络结构图，导出可编辑矢量文字并自动检查排版遮挡。</p>
+        </article>
+
+        <!-- Item 4: cols 1-6, 3:2 -->
+        <article class="work-item work-left" data-reveal>
+          <p class="work-meta"><a class="link" href="https://github.com/Lee-Eee-Eee/ai-native-researchers" target="_blank" rel="noopener noreferrer">ai-native-researchers</a></p>
+          <a class="work-frame ratio-3-2 shutter" data-reveal href="https://github.com/Lee-Eee-Eee/ai-native-researchers" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/research-workflow.png" width="1200" height="800" loading="lazy" alt="Zotero Obsidian Git Snakemake 科研工作流" />
+          </a>
+          <p class="work-desc">用 Zotero 锚定文献出处、Obsidian 记录每轮判断与证据页、Snakemake 管分析依赖的一套科研工程规范。</p>
+        </article>
+
+        <!-- Item 5: cols 9-12, 4:5 -->
+        <article class="work-item work-right" data-reveal>
+          <p class="work-meta"><a class="link" href="https://github.com/Lee-Eee-Eee/dsh-remote-dock" target="_blank" rel="noopener noreferrer">dsh-remote-dock</a> ＆ <a class="link" href="https://github.com/Lee-Eee-Eee/API-MRI" target="_blank" rel="noopener noreferrer">API-MRI</a></p>
+          <a class="work-frame ratio-4-5 shutter" data-reveal href="https://github.com/Lee-Eee-Eee/dsh-remote-dock" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/dsh-workspace.png" width="800" height="1000" loading="lazy" alt="dsh-remote-dock SSH 与 WSL 远程工作区界面" />
+          </a>
+          <p class="work-desc">DeepSeek Harness 侧栏 SSH/WSL 远程工作区插件（v0.1.5），以及拆解大模型 API 延迟、流式节奏和工具协议的诊断工具（v0.9.5）。</p>
+        </article>
+
+        <!-- Item 6: cols 3-9, 16:9 -->
+        <article class="work-item work-center" data-reveal>
+          <p class="work-meta"><a class="link" href="https://lee-eee-eee.github.io/everybody-digs-ml/" target="_blank" rel="noopener noreferrer">Everybody Digs ML</a> ＆ <a class="link" href="https://lee-eee-eee.github.io/everybody-digs-ml-lab/interactive/" target="_blank" rel="noopener noreferrer">交互学习室</a></p>
+          <a class="work-frame ratio-16-9 shutter" data-reveal href="https://lee-eee-eee.github.io/everybody-digs-ml-lab/interactive/" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/ml-training.gif" width="1280" height="720" loading="lazy" alt="Everybody Digs ML XOR 神经网络训练演示" />
+          </a>
+          <p class="work-desc">24 本中文机器学习 Notebook 与 139 道练习，搭配 18 节浏览器交互实验：先在纸上预测变化，再运行代码核对。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. showcase: Band of unequal panels (Deep Ink) -->
+    <section class="section showcase" id="showcase" aria-labelledby="showcase-heading">
+      <div class="wrap grid">
+        <h2 class="head showcase-title" id="showcase-heading" data-reveal>切片与现场</h2>
+      </div>
+      <div class="showcase-band" role="region" aria-label="实验与界面切片">
+        <a class="panel panel-lead" href="https://github.com/Lee-Eee-Eee/ohmyplt" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/ohmyplt-optical.png" width="1200" height="900" loading="lazy" alt="ohmyplt 光学透射实验示意图" />
+          <span class="panel-title">实验图、能谱拟合与硬件实景</span>
+        </a>
+        <a class="panel" href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/grid-spectrum.png" width="800" height="900" loading="lazy" alt="GRID 能谱与质量地图复核界面" />
+        </a>
+        <a class="panel" href="https://github.com/Lee-Eee-Eee/claudee-deskpet" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/claudee-parkour.png" width="480" height="270" loading="lazy" alt="Claudee 跑酷权限挑战实拍" />
+        </a>
+        <a class="panel" href="https://github.com/Lee-Eee-Eee/dsh-remote-dock" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/dsh-connect.png" width="800" height="900" loading="lazy" alt="dsh-remote-dock 多主机连接状态" />
+        </a>
+      </div>
+      <div class="wrap">
+        <p class="showcase-cap" data-reveal>鼠标悬停任意切片可展开查看局部；点击直达对应仓库。</p>
+      </div>
+    </section>
+
+    <!-- 4. about: Portrait as drop cap (Cobalt Ultramarine) -->
+    <section class="section about wrap" id="about" aria-labelledby="about-heading">
+      <div class="grid about-grid">
+        <div class="about-facts">
+          <h2 class="about-heading" id="about-heading" data-reveal>关于</h2>
+          <p data-reveal style="--i:1">清华大学 · 工物系</p>
+          <p data-reveal style="--i:2">北京 · 海淀</p>
+          <p data-reveal style="--i:3"><a class="link" href="https://github.com/Lee-Eee-Eee" target="_blank" rel="noopener noreferrer">github.com/Lee-Eee-Eee</a></p>
+        </div>
+
+        <div class="about-body" data-reveal>
+          <p class="about-lead">
+            <img class="drop-cap-img" src="./assets/dada-stamp.png" width="360" height="360" loading="lazy" alt="李涛拼贴印章图形" />
+            我是李涛，清华大学工程物理系本科生。习惯把数据源、拟合残差和硬件连线摊在桌面核对清楚。
+          </p>
+          <p class="about-note">
+            这些公开代码大多从课程、课题和教学需求长出来：做过逼自己做深蹲的 <a class="link-plain" href="https://github.com/Lee-Eee-Eee/claudee-deskpet" target="_blank" rel="noopener noreferrer">Claudee</a>、给天格团队写过 <a class="link-plain" href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab" target="_blank" rel="noopener noreferrer">GRID Calibration Lab</a>，也整理了开源的 <a class="link-plain" href="https://github.com/Lee-Eee-Eee/everybody-digs-ml" target="_blank" rel="noopener noreferrer">Everybody Digs ML</a>。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. list: Giant word + filled bar rows (Vermilion Red) -->
+    <section class="section list-sec wrap" id="index" aria-labelledby="index-heading">
+      <div class="list-col">
+        <h2 class="display giant-word" id="index-heading" data-reveal>INDEX</h2>
+
+        <div class="bars" data-reveal>
+          <details class="bar" open>
+            <summary>
+              <span>在研课题与硬件合作</span>
+              <span class="bar-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="bar-body">
+              <div class="bar-row">
+                <span class="bar-name">XeSINE-Net · 反应堆三维碘–氙状态推断</span>
+                <span class="bar-val">PyTorch · DONJON REP900</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name">GRID 10B/11B 在轨辐照与 SEP 事件研究</span>
+                <span class="bar-val">Geant4 · C++ · Snakemake</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://github.com/soranatsu/Low-Power-MCA" target="_blank" rel="noopener noreferrer">Low-Power MCA</a>（TH²³⁴U 团队多道能谱仪）</span>
+                <span class="bar-val">STM32G474 · ADC</span>
+              </div>
+            </div>
+          </details>
+
+          <details class="bar">
+            <summary>
+              <span>交互网页与评测工具</span>
+              <span class="bar-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="bar-body">
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://lee-eee-eee.github.io/solidgeo_aiedu/" target="_blank" rel="noopener noreferrer">立几工坊</a>（三维立体几何教学画板）</span>
+                <span class="bar-val">Three.js · KaTeX</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://lee-eee-eee.github.io/tgai-hw2-benchmark/" target="_blank" rel="noopener noreferrer">tgai-hw2-benchmark</a>（SVG 动画基准展厅）</span>
+                <span class="bar-val">16 组沙盒样本</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://github.com/Lee-Eee-Eee/EduAnalytics" target="_blank" rel="noopener noreferrer">EduAnalytics</a>（MOOC 数据分析与问答）</span>
+                <span class="bar-val">Flask · ECharts</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://github.com/Lee-Eee-Eee/LLM_writing_evaluation" target="_blank" rel="noopener noreferrer">LLM Writing Evaluation</a></span>
+                <span class="bar-val">NLP · 统计学</span>
+              </div>
+            </div>
+          </details>
+
+          <details class="bar">
+            <summary>
+              <span>常用工具与语言</span>
+              <span class="bar-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="bar-body">
+              <div class="bar-row">
+                <span class="bar-name">科学计算与建模</span>
+                <span class="bar-val">Python · SciPy · PyTorch · Geant4</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name">嵌入式与底层</span>
+                <span class="bar-val">C · Cortex-M0+ · STM32 · UART</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name">图形与可复现管线</span>
+                <span class="bar-val">Matplotlib · Plotly · Snakemake</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name">前端与知识库</span>
+                <span class="bar-val">JavaScript · Three.js · Zotero · Obsidian</span>
+              </div>
+            </div>
+          </details>
+
+          <details class="bar">
+            <summary>
+              <span>公开资料与文档入口</span>
+              <span class="bar-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="bar-body">
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://github.com/Lee-Eee-Eee" target="_blank" rel="noopener noreferrer">GitHub 账号主页</a></span>
+                <span class="bar-val">@Lee-Eee-Eee</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab/wiki" target="_blank" rel="noopener noreferrer">GRID Calibration Lab Wiki</a></span>
+                <span class="bar-val">使用教程</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://lee-eee-eee.github.io/everybody-digs-ml/" target="_blank" rel="noopener noreferrer">Everybody Digs ML 课程网站</a></span>
+                <span class="bar-val">GitHub Pages</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name"><a class="link" href="https://lee-eee-eee.github.io/everybody-digs-ml-lab/interactive/" target="_blank" rel="noopener noreferrer">ML 交互学习室</a></span>
+                <span class="bar-val">18 节浏览器机器学习交互实验</span>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <p class="list-note" data-reveal>以上公开项目的源码、示例数据、运行脚本与说明文档，均可在对应的 GitHub 仓库中直接查阅与复核。</p>
+      </div>
+    </section>
+
+    <!-- 6. contact: The email as display type (Deep Ink) -->
+    <section class="section contact wrap" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-top">
+        <h2 class="head contact-heading" id="contact-heading" data-reveal>联系</h2>
+        <p class="contact-prompt" data-reveal>欢迎交流探测器标定、嵌入式原型或科研工作流里的具体问题。</p>
+      </div>
+
+      <div class="contact-mid">
+        <a class="contact-email" href="mailto:litao24@mails.tsinghua.edu.cn" data-reveal>
+          <span>litao24</span><span>@mails.tsinghua.edu.cn</span>
+        </a>
+      </div>
+
+      <footer class="contact-foot">
+        <p>北京 · 清华大学工程物理系</p>
+        <div class="contact-links">
+          <a class="link" href="https://github.com/Lee-Eee-Eee" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="link" href="https://github.com/Lee-Eee-Eee/GRID_Calibration_Lab" target="_blank" rel="noopener noreferrer">GRID Lab</a>
+          <a class="link" href="https://github.com/Lee-Eee-Eee/ohmyplt" target="_blank" rel="noopener noreferrer">ohmyplt</a>
+          <a class="link" href="https://lee-eee-eee.github.io/everybody-digs-ml/" target="_blank" rel="noopener noreferrer">Everybody Digs ML</a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
